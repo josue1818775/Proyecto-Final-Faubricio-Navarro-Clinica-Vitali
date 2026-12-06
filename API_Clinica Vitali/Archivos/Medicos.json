@@ -1,0 +1,32 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "David alvarado",
+    "CedulaProfesional": "MED001",
+    "Especialidad": "Medicina General",
+    "Telefono": "88887777",
+    "Correo": "david@clinica.com",
+    "HorarioConsulta": "08:00-16:00",
+    "Estado": 1
+  },
+  {
+    "Id": 2,
+    "Nombre": "Bayron Ruiz",
+    "CedulaProfesional": "MED001",
+    "Especialidad": "Dermatologia",
+    "Telefono": "63949380",
+    "Correo": "Bay@clinica.com",
+    "HorarioConsulta": "16:00-12:00",
+    "Estado": 0
+  },
+  {
+    "Id": 2,
+    "Nombre": "Bayron Ruiz",
+    "CedulaProfesional": "MED001",
+    "Especialidad": "Dermatologia",
+    "Telefono": "88887777",
+    "Correo": "Bay@clinica.com",
+    "HorarioConsulta": "16:00-12:00",
+    "Estado": 1
+  }
+]

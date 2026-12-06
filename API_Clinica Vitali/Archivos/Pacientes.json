@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "Nombre": "Josue Navarro",
+    "Cedula": "123456789",
+    "FechaNacimiento": "2005-01-15T00:00:00",
+    "Genero": "Masculino",
+    "Direccion": "Alajuela",
+    "Telefono": "88888888",
+    "Correo": "Josue@gmail.com",
+    "EstadoClinico": "Inactivo",
+    "FechaRegistro": "2026-11-18T00:00:00"
+  },
+  {
+    "Id": 2,
+    "Nombre": " Noe Navarro",
+    "Cedula": "258960854",
+    "FechaNacimiento": "2005-10-15T00:00:00",
+    "Genero": "Masculino",
+    "Direccion": "Nicoya",
+    "Telefono": "63999380",
+    "Correo": "Noee@gmail.com",
+    "EstadoClinico": "Inactivo",
+    "FechaRegistro": "2026-11-19T00:00:00"
+  },
+  {
+    "Id": 3,
+    "Nombre": " Josue Mendez",
+    "Cedula": "5555665566",
+    "FechaNacimiento": "2005-10-15T00:00:00",
+    "Genero": "Masculino",
+    "Direccion": "Nicoya",
+    "Telefono": "88888888",
+    "Correo": "Mnde@gmail.com",
+    "EstadoClinico": "Activo",
+    "FechaRegistro": "2026-11-19T00:00:00"
+  }
+]
