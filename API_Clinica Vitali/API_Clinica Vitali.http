@@ -1,0 +1,6 @@
+@API_Clinica_Vitali_HostAddress = http://localhost:5162
+
+GET {{API_Clinica_Vitali_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
